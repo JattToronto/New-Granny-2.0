@@ -1,0 +1,6 @@
+{
+  "name": "The Matron",
+  "description": "First-person 3D survival horror stealth game featuring spatial audio, randomized puzzles, supernatural sanity events, and an adaptive AI stalker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
